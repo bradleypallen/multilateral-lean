@@ -1,0 +1,31 @@
+import Multilateral.Attitudes.Results
+
+#print axioms Multilateral.Attitudes.wrongI
+#print axioms Multilateral.Attitudes.wrongE
+#print axioms Multilateral.Attitudes.hopeFear
+#print axioms Multilateral.Attitudes.belief_of_regret
+#print axioms Multilateral.Attitudes.ascI
+#print axioms Multilateral.Attitudes.ascE
+#print axioms Multilateral.Attitudes.hasI
+#print axioms Multilateral.Attitudes.hasE
+#print axioms Multilateral.Attitudes.respects_of_admissible
+#print axioms Multilateral.Attitudes.soundness
+#print axioms Multilateral.Attitudes.consistent_of_model
+#print axioms Multilateral.Attitudes.has_imp_asc
+#print axioms Multilateral.Attitudes.asc_imp_has
+#print axioms Multilateral.Attitudes.rejHas_of_rejAsc
+#print axioms Multilateral.Attitudes.rejAsc_of_rejHas
+#print axioms Multilateral.Attitudes.absurd_of_regret_of_rej
+#print axioms Multilateral.Attitudes.absurd_of_observed_of_not_believes
+#print axioms Multilateral.Attitudes.absurd_of_observed_boo_of_not_disapproves
+#print axioms Multilateral.Attitudes.desire_of_assert
+#print axioms Multilateral.Attitudes.desire_of_denial
+#print axioms Multilateral.Attitudes.consistent_empty
+#print axioms Multilateral.Attitudes.not_believes_of_assert
+#print axioms Multilateral.Attitudes.not_assert_of_believes
+#print axioms Multilateral.Attitudes.moorean_consistent
+#print axioms Multilateral.Attitudes.not_hopes_of_hope
+#print axioms Multilateral.Attitudes.amoralist_consistent
+#print axioms Multilateral.Attitudes.moral_moorean_consistent
+#print axioms Multilateral.Attitudes.boo_moorean_consistent
+#print axioms Multilateral.Attitudes.unwin

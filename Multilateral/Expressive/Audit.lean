@@ -1,0 +1,32 @@
+import Multilateral.Expressive.Completeness
+
+#print axioms Multilateral.Expressive.StrongSet.empty
+#print axioms Multilateral.Expressive.StrongSet.insert
+#print axioms Multilateral.Expressive.Deriv.weaken
+#print axioms Multilateral.Expressive.Deriv.weaken_insert
+#print axioms Multilateral.Expressive.Deriv.hyp
+#print axioms Multilateral.Expressive.Deriv.ofFree
+#print axioms Multilateral.Expressive.Deriv.ofEML
+#print axioms Multilateral.Expressive.Deriv.raa
+#print axioms Multilateral.Expressive.Deriv.contradiction
+#print axioms Multilateral.Expressive.Deriv.cut_bot
+#print axioms Multilateral.Expressive.Deriv.trans_bot
+#print axioms Multilateral.Expressive.Deriv.eml
+#print axioms Multilateral.Expressive.uEval_lift
+#print axioms Multilateral.Expressive.Lit.tr_item
+#print axioms Multilateral.Expressive.strong_axiomOf
+#print axioms Multilateral.Expressive.Item.strong_tr
+#print axioms Multilateral.Expressive.Deriv.toEML
+#print axioms Multilateral.Expressive.Lit.holds_tr
+#print axioms Multilateral.Expressive.usat_tr
+#print axioms Multilateral.Expressive.soundness
+#print axioms Multilateral.Expressive.consistent_of_model
+#print axioms Multilateral.Expressive.Counterparts.toPos
+#print axioms Multilateral.Expressive.Counterparts.ofPos
+#print axioms Multilateral.Expressive.Counterparts.deriv_axiomOf
+#print axioms Multilateral.Expressive.Counterparts.deriv_sigma
+#print axioms Multilateral.Expressive.Counterparts.holds_iff
+#print axioms Multilateral.Expressive.Counterparts.model_existence
+#print axioms Multilateral.EML.usat_contra
+#print axioms Multilateral.Expressive.Counterparts.completeness
+#print axioms Multilateral.Expressive.Counterparts.deriv_iff
