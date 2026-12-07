@@ -195,7 +195,7 @@ lake build
 
 ## Licence
 
-The Lean code and the original text of this repository are released under the MIT licence; see [LICENSE](LICENSE). The MIT licence does not cover the quotations from *Reasoning with Attitude*, which remain under the book's copyright and licence, as set out above.
+The Lean code and the original text of this repository are released under the MIT licence; see [LICENSE](LICENSE). The MIT licence does not cover the quotations from *Reasoning with Attitude*, which remain under the book's copyright and licence, as set out above and in [NOTICE](NOTICE).
 
 ## Reference
 

@@ -1,0 +1,16 @@
+Scope of the MIT licence
+
+The MIT licence in the file LICENSE covers the Lean code and the original text
+of this repository.
+
+It does not cover the short quotations from L. Incurvati and J. J. Schlöder,
+Reasoning with Attitude: Foundations and Applications of Inferential
+Expressivism (Oxford University Press, 2023). That book is (c) Oxford
+University Press 2023 and is distributed under the Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International licence
+(CC BY-NC-ND 4.0), https://creativecommons.org/licenses/by-nc-nd/4.0/.
+The quotations, each given with a page reference, are made for criticism and
+review and remain under the book's copyright and licence.
+
+This repository is an independent work and is not endorsed by the book's
+authors or publisher.
