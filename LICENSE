@@ -19,3 +19,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Scope: this licence covers the Lean code and the original text of this
+repository. It does not cover the short quotations from L. Incurvati and
+J. J. Schlöder, Reasoning with Attitude (Oxford University Press, 2023), which
+remain under that book's copyright and its CC BY-NC-ND 4.0 licence.

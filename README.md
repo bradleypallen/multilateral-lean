@@ -99,7 +99,7 @@ Apart from the inconsistency of Chapter 8, none of these affects the truth of an
 
 **Gaps in proofs**
 
-- **Chaining derived rules (pp. 91–92).** The soundness proof (p. 94) reads the star as “no ⊖ premisses anywhere in the subderivation”. On that reading the displayed derivations of (+∨I.), (+⊃E.) and the major premiss of (+∨E.) cover only premisses that were themselves obtained without ⊖. The unrestricted rules of Figure 3.2 need cut, which the book does not state.
+- **Chaining derived rules (pp. 91–92).** The soundness proof (p. 94) takes the star to rule out ⊖ premisses anywhere in the subderivation. On that reading the displayed derivations of (+∨I.), (+⊃E.) and the major premiss of (+∨E.) cover only premisses that were themselves obtained without ⊖. The unrestricted rules of Figure 3.2 need cut, which the book does not state.
 - **Model existence for BML (p. 95).** The enumeration of ⊖-premisses gives no model when there are none. Lemma 3.8.5 draws a conclusion about strongly rejected premisses from Lemma 3.8.4, which covers only asserted ones. Lemma 3.8.4 applies Theorem 3.6.1 to ⊥, which that theorem does not mention.
 
 **Statements to correct**
@@ -117,7 +117,7 @@ Apart from the inconsistency of Chapter 8, none of these affects the truth of an
 | 206 | Theorem 7.4.1 takes Γ and A in the language of BMLTr and leaves σ unbound | Γ and A are propositional, and the right-hand side holds for every substitution σ |
 | 211 | “the recapture principles for a paraconsistent theory” | paracomplete |
 | 216 | “WBLTr”, twice | BMLTr |
-| 225 | “We first show that ⊢ −l◇” | ⊖l◇, as the derivation concludes |
+| 225 | “We first show that ⊢EML −l◇” | ⊖l◇, as the derivation concludes |
 | 226 | l□ is such that +l□ ⊂⊃ □¬Tr⌜l◇⌝ | □¬Tr⌜l□⌝ |
 | 282 | The gloss on (SR₄\*) repeats the gloss on (SR₃\*) | If it is absurd to moderately reject a sentence, the speaker is committed to moderately asserting it |
 
@@ -152,6 +152,12 @@ Apart from the inconsistency of Chapter 8, none of these affects the truth of an
 - **Chapter 8 beyond the calculus is not formalized.** No model theory was built for a repaired conditional calculus, so none of the chapter's non-derivability claims is verified. Curry's Paradox with conditionals (§8.6) and the supposability claims of §8.5 are not covered.
 - **Chapter 9.** Soundness is proved for finite models with the counting clause for the comparative, which is this formalization's choice, and with both comparative rules kept out of starred subderivations. Completeness is not addressed; the book claims none.
 - **Sources.** The Lean code is in this repository.
+
+## The book and its licence
+
+*Reasoning with Attitude* is © Oxford University Press 2023. It is an open access publication distributed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)), and is available at [doi:10.1093/oso/9780197620984.001.0001](https://doi.org/10.1093/oso/9780197620984.001.0001).
+
+This note and the formalization are an independent work and are not endorsed by the book's authors or publisher. They reproduce no text or figures from the book beyond short quotations, each with a page reference, made for criticism and review. Those quotations remain under the book's copyright and licence.
 
 ## Use of Generative AI
 
@@ -189,7 +195,7 @@ lake build
 
 ## Licence
 
-MIT; see [LICENSE](LICENSE).
+The Lean code and the original text of this repository are released under the MIT licence; see [LICENSE](LICENSE). The MIT licence does not cover the quotations from *Reasoning with Attitude*, which remain under the book's copyright and licence, as set out above.
 
 ## Reference
 
