@@ -108,7 +108,7 @@ None of these affects the truth of an intended result. Two are gaps in proofs; t
 
 - **Not yet reviewed.** The formalization and this note were produced by Claude in one working session. No person has yet compared the Lean definitions and theorem statements with the book.
 - **The book's own proofs of Theorems 4.9.1, 4.9.5 and 4.9.6 are not checked.** The theorems are proved by other routes. Definition 4.9.3 and Lemma 4.9.4 are not formalized, and Theorem 4.9.2 is subsumed by 4.9.1.
-- **Only formal content is machine-checked.** The corrections for pp. 81 and 86 are readings of the prose. The philosophical argument of both chapters is outside the formalization.
+- **Only formal content is machine-checked.** The corrections for pp. 81, 86 and 211 are readings of the prose. The philosophical argument of these chapters is outside the formalization.
 - **Encoding of the star.** A starred subderivation is a derivation from a subset of the premisses containing only + and − sentences. In EML it must also avoid (+◇E.) and (⊕◇E.). This is the reading the book's soundness proofs use.
 - **Encoding of S5.** S5 consequence is local consequence over Kripke models whose accessibility relation is an equivalence. Derivations are sequent-style natural deduction over sets of premisses.
 - **Encoding of self-reference.** As in the book's derivations, a Liar is a sentence l together with the asserted premiss +(l ⊂⊃ ¬Tr⌜l⌝), and likewise for the other paradoxical sentences. Each consistency result covers one kind of paradoxical sentence, with every atom playing that role; no single model covers all kinds at once.
