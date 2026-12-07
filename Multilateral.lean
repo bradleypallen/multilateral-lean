@@ -30,3 +30,4 @@ import Multilateral.PEML.Soundness
 import Multilateral.PEML.Results
 import Multilateral.PEML.Countermodels
 import Multilateral.EML.Mandelkern
+import Multilateral.Cond.Minimal

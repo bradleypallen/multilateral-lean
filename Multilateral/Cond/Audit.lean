@@ -1,4 +1,5 @@
 import Multilateral.Cond.Results
+import Multilateral.Cond.Minimal
 
 open Multilateral.Cond
 
@@ -20,3 +21,5 @@ open Multilateral.Cond
 #print axioms modal_collapse
 #print axioms sound_classical
 #print axioms positive_consistent
+
+#print axioms Multilateral.Cond.Minimal.absurdity

@@ -16,3 +16,4 @@
 'Multilateral.Cond.modal_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Multilateral.Cond.sound_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Multilateral.Cond.positive_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Multilateral.Cond.Minimal.absurdity' depends on axioms: [propext]
