@@ -13,3 +13,11 @@ import Multilateral.EML.Soundness
 import Multilateral.EML.Consequences
 import Multilateral.EML.Completeness
 import Multilateral.EML.DerivedRules
+import Multilateral.Truth.Syntax
+import Multilateral.Truth.Calculus
+import Multilateral.Truth.Classical
+import Multilateral.Truth.Soundness
+import Multilateral.Truth.Models
+import Multilateral.Truth.Liar
+import Multilateral.Truth.Revenge
+import Multilateral.Truth.EpistemicLiars
