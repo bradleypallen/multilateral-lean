@@ -117,6 +117,15 @@ None of these affects the truth of an intended result. Two are gaps in proofs; t
 - **Chapters 8 and 9 are not formalized.** Conditionals and probability operators remain open.
 - **Sources.** The Lean code is in this repository.
 
+## Use of Generative AI
+
+All text and code in this repository was generated automatically by Claude, an AI model made by Anthropic. That covers the Lean definitions, theorem statements and proofs, this README, and the commit messages.
+
+- **Model.** Claude Fable 5.2 (model ID `claude-fable-5-2`), used through Claude Code in the Claude desktop app.
+- **How it was used.** The repository owner directed the work in one interactive session, with short natural-language requests such as which chapter to formalize next. Claude read the book, chose the encodings, wrote the Lean code and debugged it against the Lean compiler, wrote this README, and made the commits. No text or code was written or edited by hand.
+- **Proof checker.** Lean 4, version 4.34.0, with Mathlib at its `v4.34.0` release. Every proof is checked by Lean's kernel, so the correctness of the proofs does not rest on Claude. Whether the definitions and theorem statements render the book faithfully does, and no person has yet reviewed that.
+- **Dates.** All of the work was done on 7 December 2026.
+
 ## Repository layout
 
 ```
