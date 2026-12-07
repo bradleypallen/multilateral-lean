@@ -114,6 +114,10 @@ lake exe cache get
 lake build
 ```
 
+## Licence
+
+MIT; see [LICENSE](LICENSE).
+
 ## Reference
 
 Luca Incurvati and Julian J. Schlöder, *Reasoning with Attitude: Foundations and Applications of Inferential Expressivism*, Oxford University Press, 2023. [doi:10.1093/oso/9780197620984.001.0001](https://doi.org/10.1093/oso/9780197620984.001.0001)
