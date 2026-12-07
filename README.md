@@ -185,6 +185,20 @@ Apart from the inconsistency of Chapter 8, none of these affects the truth of an
 - **Chapter 9.** Soundness is proved for finite models with the counting clause for the comparative, which is this formalization's choice, and with both comparative rules kept out of starred subderivations. Completeness is not addressed; the book claims none.
 - **Sources.** The Lean code is in this repository.
 
+## Remaining work
+
+Every chapter with a formal system is formalized. These pieces inside those chapters are not. The table is updated as each is done.
+
+| Item | Where | Status |
+| --- | --- | --- |
+| First-order truth theory with the ω-rule, and its agreement with Kripke's construction on van Fraassen's supervaluation scheme | §7.5 | Open. The one substantial mathematical claim in the book not yet checked |
+| A repaired conditional calculus with a model theory, to test the chapter's non-derivability claims (Import-Export, the Gibbard collapse, Curry's Paradox, §8.7) | Chapter 8 | Waiting. Which repair to formalize is for the authors to say |
+| The restricted form of (+◇I.) proposed against the Epistemic Liars | §7.8 | Blocked. The book does not specify the restriction |
+| Completeness for PEML | Chapter 9 | Open. The book claims none, so this would be a new result |
+| Chapters 5 and 6 with the moral rules kept out of starred subderivations | Chapters 5–6 | Open. Would show which results depend on the reading adopted |
+| Defeasible rules, the rule for ascribing tolerance, and *wrong* and *might* relative to a common ground | pp. 179, 184, §5.6 | Open. The book only sketches these |
+| The book's own proofs of EML soundness and completeness (Definition 4.9.3, Lemma 4.9.4) | §4.9 | Open. Low priority: the theorems are proved by other routes |
+
 ## The book and its licence
 
 *Reasoning with Attitude* is © Oxford University Press 2023. It is an open access publication distributed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)), and is available at [doi:10.1093/oso/9780197620984.001.0001](https://doi.org/10.1093/oso/9780197620984.001.0001).
