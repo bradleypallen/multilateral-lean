@@ -236,12 +236,51 @@ The `Audit*.lean` files print the axioms each main theorem depends on; their out
 
 ## Building
 
-Requires [elan](https://github.com/leanprover/elan). The project uses Lean 4.34.0 and the matching Mathlib release.
+Reading the code needs no tools: the `.lean` files are plain text. To have Lean check the proofs, follow the steps below. They need a terminal, [git](https://git-scm.com/), an internet connection and about 15 GB of free disk space, most of it for Mathlib.
+
+**1. Install Lean.** Install [elan](https://github.com/leanprover/elan), Lean's version manager. On macOS or Linux:
+
+```bash
+curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
+```
+
+For Windows and other ways to install, see [lean-lang.org/install](https://lean-lang.org/install/). There is no Lean version to choose: the file `lean-toolchain` names Lean 4.34.0, and elan fetches it the first time `lake`, Lean's build tool, is run.
+
+**2. Get the code.** Clone the repository, or unzip a copy of it, and open a terminal in its top folder, the one that contains `lakefile.toml`.
+
+**3. Download Mathlib.**
 
 ```bash
 lake exe cache get
+```
+
+This downloads Mathlib together with its compiled files. Do not skip it: without it the next step compiles Mathlib from source, which takes hours.
+
+**4. Build.**
+
+```bash
 lake build
 ```
+
+This checks every proof in the formalization. With Mathlib downloaded, it took about a minute and a half on an 8-core Apple M3 laptop. It ends with `Build completed successfully`. A proof that failed to check would show as an error, and an unfinished one as a warning that mentions `sorry`; there should be neither. The output of a successful build is in `logs/build.log`.
+
+**5. Audit the axioms (optional).** In bash or zsh:
+
+```bash
+for f in Multilateral/*/Audit*.lean; do lake env lean "$f"; done
+```
+
+Each line of output names a theorem and the axioms its proof depends on. No line should name an axiom other than `propext`, `Classical.choice` and `Quot.sound`; in particular `sorryAx` should not appear. The output of the last run is in the `logs/axioms*.log` files.
+
+### Checking the Chapter 8 derivation on its own
+
+`Multilateral/Cond/Minimal.lean` needs neither Mathlib nor the rest of the project, so steps 2 to 5 can be skipped. With Lean installed, run
+
+```bash
+lean Multilateral/Cond/Minimal.lean
+```
+
+which prints nothing if the file checks. Without installing anything, paste the contents of the file into the online editor at [live.lean-lang.org](https://live.lean-lang.org/); the file checks if the editor reports no errors.
 
 ## Licence
 
