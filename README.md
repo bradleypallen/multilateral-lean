@@ -172,7 +172,7 @@ Apart from the Chapter 8 result above, none of these affects the truth of an int
 
 ## Scope and caveats
 
-- **Not yet reviewed.** The formalization and this note were produced by Claude in one working session. Apart from the Chapter 8 derivation, no person has yet compared the Lean definitions and theorem statements with the book. The Chapter 8 derivation has had three further checks: a minimal standalone Lean file and an adversarial re-reading of the chapter, both by Claude, and a check by hand against the printed rules by the repository's owner. The book's authors have been sent the repository, but nothing here should be read as endorsed by them.
+- **Not yet reviewed.** The formalization and this note were produced by Claude in one working session. Apart from the Chapter 8 derivation, no person has yet compared the Lean definitions and theorem statements with the book. The Chapter 8 derivation has had three further checks: a minimal standalone Lean file and an adversarial re-reading of the chapter, both by Claude, and a check by hand against the printed rules by the repository's owner. The book's authors have been sent the repository.
 - **The book's own proofs of Theorems 4.9.1, 4.9.5 and 4.9.6 are not checked.** The theorems are proved by other routes. Definition 4.9.3 and Lemma 4.9.4 are not formalized, and Theorem 4.9.2 is subsumed by 4.9.1.
 - **Only formal content is machine-checked.** The corrections for pp. 81, 86 and 211 are readings of the prose. The philosophical argument of these chapters is outside the formalization.
 - **Encoding of the star.** A starred subderivation is a derivation from a subset of the premisses containing only + and − sentences. In EML it must also avoid (+◇E.) and (⊕◇E.). This is the reading the book's soundness proofs use.
@@ -205,7 +205,11 @@ Every chapter with a formal system is formalized. These pieces inside those chap
 
 *Reasoning with Attitude* is © Oxford University Press 2023. It is an open access publication distributed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)), and is available at [doi:10.1093/oso/9780197620984.001.0001](https://doi.org/10.1093/oso/9780197620984.001.0001).
 
-This note and the formalization are an independent work and are not endorsed by the book's authors or publisher. They reproduce no text or figures from the book beyond short quotations, each with a page reference, made for criticism and review. Those quotations remain under the book's copyright and licence.
+This note and the formalization are an independent work and are not affiliated with the book's authors or publisher. They reproduce no text or figures from the book beyond short quotations, each with a page reference, made for criticism and review. Those quotations remain under the book's copyright and licence.
+
+## Acknowledgments
+
+Bradley P. Allen, who directed this work, thanks Luca Incurvati and Julian J. Schlöder for the book and for their feedback on this formalization; Robert Brandom for suggesting that their work be formalized in this way; and Ryan Simonelli and Ulf Hlobil for discussion and feedback. Responsibility for any errors here is his alone.
 
 ## Use of Generative AI
 
