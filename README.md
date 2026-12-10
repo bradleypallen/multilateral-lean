@@ -85,7 +85,7 @@ The source is the combination of two things the chapter endorses: that an indica
 
 **The assumption this rests on.** The derivation takes the rules of Chapter 8 and the coordination principles of the earlier chapters to form one calculus, so that (Strong Rejection) applies to sentences whose main connective is →. The chapter presents itself as extending the multilateral framework (p. 231) and applies the negation rules to conditionals (p. 239). But it never collects its rules in one place, and it never shows (Strong Rejection) applied to a conditional. If Chapter 8 is read as an informal sketch, the finding is that the rules as stated cannot all be kept.
 
-**How it was checked.** Besides the main formalization, the derivation is checked in a self-contained file, `Multilateral/Cond/Minimal.lean` (`Cond.Minimal.absurdity`). It uses core Lean only and has exactly the seven rules involved, with conditional proof in its weakest form. A separate adversarial re-reading of the chapter against the page images, also by Claude, found no restriction that blocks the derivation. Nor did a search of the whole text of the book for a restriction on the antecedent; the authors' own summary of the restrictions on conditional proof (p. 270) lists compatibility of premisses and evidence-preserving rules only. The repository's owner has since worked through the ten-line derivation by hand against the printed rules and found nothing that blocks it. The authors have not seen it.
+**How it was checked.** Besides the main formalization, the derivation is checked in a self-contained file, `Multilateral/Cond/Minimal.lean` (`Cond.Minimal.absurdity`). It uses core Lean only and has exactly the seven rules involved, with conditional proof in its weakest form. A separate adversarial re-reading of the chapter against the page images, also by Claude, found no restriction that blocks the derivation. Nor did a search of the whole text of the book for a restriction on the antecedent; the authors' own summary of the restrictions on conditional proof (p. 270) lists compatibility of premisses and evidence-preserving rules only. The repository's owner has since worked through the ten-line derivation by hand against the printed rules and found nothing that blocks it. The authors were sent the repository on 9 December 2026 and have agreed to its being public.
 
 Without the rules for conditional rejection the calculus is consistent (`Cond.positive_consistent`). The Chapter 8 results in this note that use only conditional assertion are therefore not artefacts of the inconsistency.
 
@@ -172,7 +172,7 @@ Apart from the Chapter 8 result above, none of these affects the truth of an int
 
 ## Scope and caveats
 
-- **Not yet reviewed.** The formalization and this note were produced by Claude in one working session. Apart from the Chapter 8 derivation, no person has yet compared the Lean definitions and theorem statements with the book. The Chapter 8 derivation has had three further checks: a minimal standalone Lean file and an adversarial re-reading of the chapter, both by Claude, and a check by hand against the printed rules by the repository's owner.
+- **Not yet reviewed.** The formalization and this note were produced by Claude in one working session. Apart from the Chapter 8 derivation, no person has yet compared the Lean definitions and theorem statements with the book. The Chapter 8 derivation has had three further checks: a minimal standalone Lean file and an adversarial re-reading of the chapter, both by Claude, and a check by hand against the printed rules by the repository's owner. The book's authors have been sent the repository, but nothing here should be read as endorsed by them.
 - **The book's own proofs of Theorems 4.9.1, 4.9.5 and 4.9.6 are not checked.** The theorems are proved by other routes. Definition 4.9.3 and Lemma 4.9.4 are not formalized, and Theorem 4.9.2 is subsumed by 4.9.1.
 - **Only formal content is machine-checked.** The corrections for pp. 81, 86 and 211 are readings of the prose. The philosophical argument of these chapters is outside the formalization.
 - **Encoding of the star.** A starred subderivation is a derivation from a subset of the premisses containing only + and − sentences. In EML it must also avoid (+◇E.) and (⊕◇E.). This is the reading the book's soundness proofs use.
@@ -212,9 +212,9 @@ This note and the formalization are an independent work and are not endorsed by 
 All text and code in this repository was generated automatically by Claude, an AI model made by Anthropic. That covers the Lean definitions, theorem statements and proofs, this README, and the commit messages.
 
 - **Model.** Claude Fable 5.2 (model ID `claude-fable-5-2`), used through Claude Code in the Claude desktop app.
-- **How it was used.** The repository owner directed the work in one interactive session, with short natural-language requests such as which chapter to formalize next. Claude read the book, chose the encodings, wrote the Lean code and debugged it against the Lean compiler, wrote this README, and made the commits. No text or code was written or edited by hand.
+- **How it was used.** The repository owner directed the work in one interactive session, with short natural-language requests such as which chapter to formalize next. Claude read the book, chose the encodings, wrote the Lean code and debugged it against the Lean compiler, wrote this README, and made the commits. No text or code was written or edited by hand. The setup and the instructions given, in order and quoted exactly, are in [METHODOLOGY.md](METHODOLOGY.md).
 - **Proof checker.** Lean 4, version 4.34.0, with Mathlib at its `v4.34.0` release. Every proof is checked by Lean's kernel, so the correctness of the proofs does not rest on Claude. Whether the definitions and theorem statements render the book faithfully does, and no person has yet reviewed that.
-- **Dates.** All of the work was done on 7 December 2026.
+- **Dates.** The Lean code and the first full README were produced on 7 December 2026. The README was revised on 8 and 10 December.
 
 ## Repository layout
 
@@ -232,6 +232,7 @@ Multilateral/Truth/       Syntax, Calculus, Classical, Soundness, Models, Liar,
 Multilateral/Cond/        Syntax, Calculus, Results, Minimal
 Multilateral/PEML/        Syntax, Calculus, Soundness, Results, Countermodels
 logs/                     build log and axiom audits
+METHODOLOGY.md            how the repository was generated: setup and instructions
 ```
 
 The `Audit*.lean` files print the axioms each main theorem depends on; their output is in `logs/`.
